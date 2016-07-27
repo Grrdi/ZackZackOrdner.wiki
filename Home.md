@@ -49,16 +49,6 @@ D.h. nur vertrauenswuerdige Befehldateiten einspielen.<br>
 <br>
 
 <br>
-In<br>
-E:\GeKo2All\ZackZackOrdner\SchnellOrdner.ahk.ausn<br>
-findet Ihr Vorschlaege, falls euch zu oft das Fenster aufpoppt.<br>
-Diese koennen auch hier wirksam gemacht werden:<br>
-
-C:\Users\Gerd\AppData\Roaming\Zack\SchnellOrdner.ahk.ausn <br>
-
-E:\GeKo2All\ZackZackOrdner\SchnellOrdner.ahk.VENUE8PRO3845.ausn<br>
-
-E:\GeKo2All\ZackZackOrdner\SchnellOrdner.ahk.Gerd.ausn<br>
 <h2>Start-Pfad</h2>
 Das Skript benoetigt wenigstens einen Start-Pfad, fuer die rekursive Ordnernamenssuche.
 Die momentan wirksamen Start-Pfade sind uber den waehlbaren Kontainer gezielt einstellbar.
