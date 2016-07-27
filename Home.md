@@ -17,7 +17,7 @@ Dieser Pfad wird bei den Aktionen der obenstehenden Buttons verwendet: ( - von l
 <br>
  - (Button1)  aktualisiert den Pfad selbst --> <b>Klick-Empfehlung</b> oder <b>F5</b> bei jedem interessiernenden Zwischenergebnis<br>
  - (Button2)  schnelle Ordnerauswahl in Datei-Auswahl-Fenstern des Betriebsystems <br>
- - (Button3)  Liste --> Clipboard <br>
+ - (Button3)  Pfad oben (ein Klick) oder Pfad-Liste (zwei Klicks) --> Clipboard <br>
  - (Button4)  Auswahl in einem neuen Explorer oeffnen <br>
  - (Button5)  Kopieren/Verschieben von Datein, die in einem Explorer-Fenster vorher manuell markiert wurden (Kopie-Ziel ist die Auswahl also die Zeile ganz oben)<br>
  - (Button6)  Benutzerdefiniertes wenn benutzerspezifisches Skript Button6.ahk vorhanden.<br>
@@ -27,7 +27,7 @@ Dieser Pfad wird bei den Aktionen der obenstehenden Buttons verwendet: ( - von l
 (Button <i>Ordner</i> ist der einzelne Button, der nur ueber aktivierten Explorer-Fenstern erscheint, er ist mit <i>Ordner</i> beschriftet)
 <br>
 AutoPop ist inzwischen deaktiviert, mit der Tastenkombination [Win] + [n] ruft man ersatzweise ZZO auf.<br>
-Eine weitere wichtige Funktion "AutoPop" (wird beendet mit Button2) soll noch kurz gezeigt werden.<br>
+Eine weitere wichtige Funktion war "AutoPop" (wird beendet mit Button2) soll noch kurz gezeigt werden.<br>
 Voraussetzung: Haken bei WinWait ist gesetzt.<br>
 Minimiere das ZackZackOrdner Fenster mit F4 und oeffne ein anders Programm, welches Speichern unter oder Datei oeffnen zulaesst. Mach dies und das ZackZackOrdner Fenster sollte aufspringen. dort kann nun wieder ein Ordner vorgewaehlt werden, der jedoch mit dem Button2 -> I direkt vor dem Dateiname eingefuegt wird.<br>
 Falls dies beim gewaehlten Programm nicht (vollstaendig) funktioniert kann auch nach dem erfolglos mit den Haken unterm Button2 getestet wurde, der -> Clip Button3 verwendet werden um das Ergbnis in den Zwischenspeicher zu bringen, aus dem es dann manuell an die richtige Stelle kopiert werden kann.<br>
