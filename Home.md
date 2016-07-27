@@ -26,6 +26,7 @@ Dieser Pfad wird bei den Aktionen der obenstehenden Buttons verwendet: ( - von l
 <br>
 (Button <i>Ordner</i> ist der einzelne Button, der nur ueber aktivierten Explorer-Fenstern erscheint, er ist mit <i>Ordner</i> beschriftet)
 <br>
+AutoPop ist inzwischen deaktiviert, mit der Tastenkombination [Win] + [n] ruft man ersatzweise ZZO auf.<br>
 Eine weitere wichtige Funktion "AutoPop" (wird beendet mit Button2) soll noch kurz gezeigt werden.<br>
 Voraussetzung: Haken bei WinWait ist gesetzt.<br>
 Minimiere das ZackZackOrdner Fenster mit F4 und oeffne ein anders Programm, welches Speichern unter oder Datei oeffnen zulaesst. Mach dies und das ZackZackOrdner Fenster sollte aufspringen. dort kann nun wieder ein Ordner vorgewaehlt werden, der jedoch mit dem Button2 -> I direkt vor dem Dateiname eingefuegt wird.<br>
